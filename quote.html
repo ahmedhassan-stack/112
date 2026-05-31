@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب عرض سعر — شركة الإبداع للمقاولات</title>
+  <meta name="description" content="اطلب عرض سعر مجاني من شركة الإبداع للمقاولات">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="custom-cursor"></div>
+<div class="custom-cursor-dot"></div>
+
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">إ</div>
+        <div class="nav-logo-text">
+          <span>شركة الإبداع للمقاولات</span>
+          <span>Al-Ibda Construction Co.</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="projects.html">مشاريعنا</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="quote.html" class="btn-chrome nav-cta active" style="border-radius:50px">اطلب عرض سعر</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close">✕</button>
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">من نحن</a>
+  <a href="services.html">خدماتنا</a>
+  <a href="projects.html">مشاريعنا</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a href="quote.html">اطلب عرض سعر</a>
+</div>
+
+<div class="social-sidebar" id="social-sidebar"></div>
+
+<section class="inner-hero">
+  <div class="inner-hero-bg"></div>
+  <div class="inner-hero-content reveal">
+    <div class="breadcrumb">
+      <a href="index.html">الرئيسية</a>
+      <span>←</span>
+      <span style="color:var(--silver-light)">طلب عرض سعر</span>
+    </div>
+    <h1 class="inner-hero-title">طلب عرض سعر مجاني</h1>
+    <p class="inner-hero-subtitle">أرسل تفاصيل مشروعك ونتواصل معك خلال ٢٤ ساعة</p>
+  </div>
+</section>
+
+<section style="padding:80px 0 120px">
+  <div class="container">
+    <div class="quote-container">
+
+      <!-- Progress Bar -->
+      <div class="progress-bar-wrap reveal">
+        <div class="progress-steps">
+          <div class="progress-step active" data-step="1">
+            <div class="step-circle">١</div>
+            <span class="step-label">معلومات التواصل</span>
+          </div>
+          <div class="progress-step" data-step="2">
+            <div class="step-circle">٢</div>
+            <span class="step-label">تفاصيل المشروع</span>
+          </div>
+          <div class="progress-step" data-step="3">
+            <div class="step-circle">٣</div>
+            <span class="step-label">متطلبات إضافية</span>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width:33.33%"></div>
+        </div>
+      </div>
+
+      <!-- Form Container -->
+      <div class="quote-form-container reveal" id="quote-form">
+
+        <!-- Step 1: Contact Info -->
+        <div class="form-step active" id="step-1">
+          <h2 class="form-step-title">معلومات التواصل</h2>
+          <p class="form-step-desc">أخبرنا كيف نتواصل معك لمناقشة تفاصيل مشروعك</p>
+
+          <div class="form-group">
+            <label for="name">الاسم الكامل <span style="color:var(--silver-mid)">*</span></label>
+            <input type="text" id="name" class="form-control" placeholder="محمد العبدالله" required>
+          </div>
+
+          <div class="form-group">
+            <label>رقم الجوال <span style="color:var(--silver-mid)">*</span></label>
+            <div class="phone-input-group">
+              <select id="countryCode" class="form-control country-code-select">
+                <option value="+966">🇸🇦 +966</option>
+                <option value="+971">🇦🇪 +971</option>
+                <option value="+965">🇰🇼 +965</option>
+                <option value="+974">🇶🇦 +974</option>
+                <option value="+973">🇧🇭 +973</option>
+                <option value="+968">🇴🇲 +968</option>
+                <option value="+20">🇪🇬 +20</option>
+                <option value="+962">🇯🇴 +962</option>
+              </select>
+              <input type="tel" id="phone" class="form-control" placeholder="5X XXX XXXX" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" class="form-control" placeholder="example@email.com">
+          </div>
+
+          <div class="form-group">
+            <label>طريقة التواصل المفضلة</label>
+            <div class="contact-method-grid">
+              <button type="button" class="contact-method-opt selected" onclick="selectMethod(this,'واتساب')">
+                <input type="radio" name="contactMethod" value="واتساب" checked style="display:none">
+                <span>💬</span>واتساب
+              </button>
+              <button type="button" class="contact-method-opt" onclick="selectMethod(this,'مكالمة')">
+                <input type="radio" name="contactMethod" value="مكالمة" style="display:none">
+                <span>📞</span>مكالمة هاتفية
+              </button>
+              <button type="button" class="contact-method-opt" onclick="selectMethod(this,'بريد')">
+                <input type="radio" name="contactMethod" value="بريد" style="display:none">
+                <span>✉️</span>بريد إلكتروني
+              </button>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <div></div>
+            <button type="button" class="btn-chrome" data-next-step="2">
+              التالي ←
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Project Details -->
+        <div class="form-step" id="step-2">
+          <h2 class="form-step-title">تفاصيل المشروع</h2>
+          <p class="form-step-desc">ساعدنا على فهم مشروعك بشكل أفضل لتقديم عرض دقيق</p>
+
+          <div class="form-group">
+            <label for="projectType">نوع المشروع <span style="color:var(--silver-mid)">*</span></label>
+            <select id="projectType" class="form-control" required>
+              <option value="">اختر نوع المشروع</option>
+              <option value="سكني">سكني (فيلا - شقة - مجمع)</option>
+              <option value="تجاري">تجاري (مكاتب - محلات - برج)</option>
+              <option value="صناعي">صناعي (مصنع - مستودع)</option>
+              <option value="ترميم">ترميم وتجديد</option>
+              <option value="بنية تحتية">بنية تحتية (طرق - شبكات)</option>
+              <option value="أخرى">أخرى</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="city">موقع المشروع <span style="color:var(--silver-mid)">*</span></label>
+            <select id="city" class="form-control" required>
+              <option value="">اختر المدينة</option>
+              <option value="الرياض">الرياض</option>
+              <option value="جدة">جدة</option>
+              <option value="مكة المكرمة">مكة المكرمة</option>
+              <option value="المدينة المنورة">المدينة المنورة</option>
+              <option value="الدمام">الدمام</option>
+              <option value="الخبر">الخبر</option>
+              <option value="الطائف">الطائف</option>
+              <option value="تبوك">تبوك</option>
+              <option value="أبها">أبها</option>
+              <option value="القصيم">القصيم</option>
+              <option value="حائل">حائل</option>
+              <option value="أخرى">مدينة أخرى</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="area">المساحة التقريبية (م²) <span style="color:var(--silver-mid)">*</span></label>
+            <input type="number" id="area" class="form-control" placeholder="مثال: 500" min="1" required>
+          </div>
+
+          <div class="form-group">
+            <label>الميزانية التقريبية</label>
+            <div class="budget-slider-wrap">
+              <div class="budget-display" id="budget-display">٥٠٠,٠٠٠ ريال</div>
+              <input type="range" id="budget-slider" min="50000" max="10000000" value="500000" step="50000">
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:0.75rem;color:var(--text-gray-dark)">
+                <span>٥٠ ألف</span>
+                <span>١٠ مليون+</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="timeline">الجدول الزمني المطلوب</label>
+            <input type="date" id="timeline" class="form-control">
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn-outline" data-prev-step="1">→ السابق</button>
+            <button type="button" class="btn-chrome" data-next-step="3">التالي ←</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Additional Requirements -->
+        <div class="form-step" id="step-3">
+          <h2 class="form-step-title">متطلبات إضافية</h2>
+          <p class="form-step-desc">أي تفاصيل إضافية تساعدنا على تقديم أفضل عرض ممكن</p>
+
+          <div class="form-group">
+            <label for="description">وصف المشروع بالتفصيل</label>
+            <textarea id="description" class="form-control" rows="5"
+              placeholder="صف مشروعك بالتفصيل: نوع التشطيب، المواصفات المطلوبة، أي متطلبات خاصة..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>رفع ملفات أو مخططات (اختياري)</label>
+            <div class="upload-area" onclick="document.getElementById('file-upload').click()">
+              <input type="file" id="file-upload" accept=".pdf,.jpg,.jpeg,.png,.dwg" multiple>
+              <span class="upload-icon">📎</span>
+              <div class="upload-text">اضغط لرفع الملفات أو اسحبها هنا</div>
+              <div class="upload-hint">PDF, JPG, PNG — بحد أقصى 10MB لكل ملف</div>
+            </div>
+            <div id="file-list" style="margin-top:10px;font-size:0.82rem;color:var(--text-gray-mid)"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">ملاحظات خاصة</label>
+            <textarea id="notes" class="form-control" rows="3"
+              placeholder="أي ملاحظات أو متطلبات خاصة تريد إضافتها..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <div class="checkbox-group">
+              <input type="checkbox" id="terms" required>
+              <label for="terms">أوافق على التواصل معي لمناقشة تفاصيل المشروع وتقديم عرض السعر</label>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn-outline" data-prev-step="2">→ السابق</button>
+            <button type="button" class="btn-chrome" id="submit-quote" style="gap:10px">
+              ✓ إرسال الطلب عبر واتساب
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Success Screen -->
+      <div id="success-screen" class="success-screen">
+        <div class="success-circle">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45"/>
+            <path d="M30 50 L45 65 L70 35"/>
+          </svg>
+        </div>
+        <h2>تم إرسال طلبك بنجاح! 🎉</h2>
+        <p>
+          شكراً لتواصلك مع شركة الإبداع للمقاولات.<br>
+          سيتم فتح واتساب تلقائياً برسالة تحتوي على تفاصيل طلبك.<br>
+          سيتواصل معك فريقنا خلال ٢٤ ساعة.
+        </p>
+        <a href="index.html" class="btn-chrome">العودة للرئيسية</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Benefits section -->
+<section style="background:var(--bg-secondary);padding:80px 0">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">لماذا تختارنا</div>
+      <h2 class="section-title">ما تحصل عليه<br><span>مع عرض سعرنا</span></h2>
+      <div class="chrome-divider"></div>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="glass-card why-card">
+        <div class="why-icon">🆓</div>
+        <h3>مجاني تماماً</h3>
+        <p>عرض السعر مجاني ولا يلزمك بأي شيء. استفد من خبرتنا دون أي التزام مسبق.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">⚡</div>
+        <h3>رد سريع</h3>
+        <p>نتواصل معك خلال ٢٤ ساعة من تلقي طلبك لمناقشة تفاصيل مشروعك.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">📊</div>
+        <h3>عرض تفصيلي</h3>
+        <p>نقدم عرض سعر شفاف ومفصل يشمل جميع بنود المشروع دون أي تكاليف خفية.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">🤝</div>
+        <h3>استشارة مجانية</h3>
+        <p>يرافق عرض السعر استشارة هندسية مجانية من أحد خبرائنا المتخصصين.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+
+<div class="whatsapp-float">
+  <a href="#" class="whatsapp-btn" target="_blank" rel="noopener">
+    <div class="whatsapp-pulse"></div>💬
+  </a>
+  <div class="whatsapp-tooltip">تواصل معنا الآن</div>
+</div>
+<button class="back-to-top" id="back-to-top" aria-label="للأعلى">↑</button>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/form.js"></script>
+<script>
+function selectMethod(btn, value) {
+  document.querySelectorAll('.contact-method-opt').forEach(b => b.classList.remove('selected'));
+  btn.classList.add('selected');
+}
+
+// File upload display
+document.addEventListener('DOMContentLoaded', () => {
+  const fileInput = document.getElementById('file-upload');
+  const fileList = document.getElementById('file-list');
+  if (fileInput && fileList) {
+    fileInput.addEventListener('change', () => {
+      const files = Array.from(fileInput.files);
+      fileList.innerHTML = files.map(f =>
+        '<div style="padding:6px 0;border-bottom:1px solid var(--glass-border)">📄 ' + f.name + ' (' + (f.size/1024).toFixed(1) + ' KB)</div>'
+      ).join('');
+    });
+  }
+});
+</script>
+</body>
+</html>

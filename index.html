@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شركة الإبداع للمقاولات — نبني أحلامك</title>
+  <meta name="description" content="شركة الإبداع للمقاولات — شركة مقاولات رائدة في المملكة العربية السعودية منذ 2005">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-logo">
+    <div class="loader-logo-icon">إ</div>
+    <div class="loader-company-name">شركة الإبداع للمقاولات</div>
+    <div class="loader-tagline">Al-Ibda Construction Co.</div>
+  </div>
+  <div class="loader-progress">
+    <div class="loader-progress-bar"></div>
+  </div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="custom-cursor"></div>
+<div class="custom-cursor-dot"></div>
+
+<!-- Page Transition -->
+<div class="page-transition"></div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">إ</div>
+        <div class="nav-logo-text">
+          <span>شركة الإبداع للمقاولات</span>
+          <span>Al-Ibda Construction Co.</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="projects.html">مشاريعنا</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="quote.html" class="btn-chrome nav-cta" style="border-radius:50px">اطلب عرض سعر</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close">✕</button>
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">من نحن</a>
+  <a href="services.html">خدماتنا</a>
+  <a href="projects.html">مشاريعنا</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a href="quote.html">اطلب عرض سعر</a>
+</div>
+
+<!-- Social Sidebar -->
+<div class="social-sidebar" id="social-sidebar"></div>
+
+<!-- ══════════════════════════════════════
+     Hero Section
+     ══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg parallax-bg"></div>
+  <canvas id="particles-canvas" style="position:absolute;inset:0;width:100%;height:100%"></canvas>
+
+  <div class="container" style="position:relative;z-index:2">
+    <div class="hero-content">
+      <div class="hero-tag">🏗 رائدون في صناعة البناء منذ ٢٠٠٥</div>
+      <h1 class="hero-title">
+        نبني <span class="chrome-text">أحلامك</span>
+        بجودة لا تضاهى
+      </h1>
+      <p class="hero-subtitle">
+        شركة الإبداع للمقاولات — خبرة أكثر من ١٩ عاماً في البناء والتشييد بالمملكة العربية السعودية. نقدم حلولاً متكاملة من التصميم إلى التسليم بأعلى معايير الجودة العالمية.
+      </p>
+      <div class="hero-btns">
+        <a href="quote.html" class="btn-chrome">
+          <span>🏗</span> اطلب عرض سعر مجاني
+        </a>
+        <a href="projects.html" class="btn-outline">
+          شاهد مشاريعنا ←
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-indicator-line"></div>
+    <span>مرّر</span>
+  </div>
+  <div class="hero-scroll-divider"></div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Stats
+     ══════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid reveal-stagger">
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="19" data-suffix="+">٠</span></span>
+        <div class="stat-label">سنوات الخبرة</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="450" data-suffix="+">٠</span></span>
+        <div class="stat-label">مشروع منجز</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="380" data-suffix="+">٠</span></span>
+        <div class="stat-label">عميل راضٍ</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="120" data-suffix="+">٠</span></span>
+        <div class="stat-label">فريق متخصص</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     About Snippet
+     ══════════════════════════════════════ -->
+<section style="background:var(--bg-secondary)">
+  <div class="container">
+    <div class="home-about-grid">
+      <div class="about-img-wrap reveal-left">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="شركة الإبداع للمقاولات" loading="lazy" style="border-radius:20px;width:100%;height:500px;object-fit:cover">
+        <div class="about-img-accent">
+          <strong>٤٥٠+</strong>
+          <span>مشروع مكتمل</span>
+        </div>
+      </div>
+      <div class="about-text-side reveal-right">
+        <div class="section-tag">من نحن</div>
+        <h2 class="section-title">رواد البناء في<br><span>المملكة العربية السعودية</span></h2>
+        <div class="chrome-divider" style="margin: 0 0 28px"></div>
+        <p>منذ تأسيسنا عام ٢٠٠٥، نبني شركة الإبداع للمقاولات ثقتها مشروعاً بمشروع. نؤمن بأن كل مبنى هو قصة نجاح، وكل عميل هو شريك في رحلة البناء.</p>
+        <p>نمزج بين الخبرة التقنية العميقة والتصميم الإبداعي لنقدم مشاريع تتجاوز التوقعات وتصمد أمام اختبار الزمن.</p>
+        <div style="display:flex;gap:24px;margin:28px 0;flex-wrap:wrap">
+          <div class="glass-card" style="padding:18px 24px;text-align:center;flex:1;min-width:130px">
+            <div style="font-size:1.5rem;margin-bottom:6px">🏆</div>
+            <div style="font-size:0.8rem;color:var(--text-gray-mid)">أفضل شركة مقاولات ٢٠٢٣</div>
+          </div>
+          <div class="glass-card" style="padding:18px 24px;text-align:center;flex:1;min-width:130px">
+            <div style="font-size:1.5rem;margin-bottom:6px">✅</div>
+            <div style="font-size:0.8rem;color:var(--text-gray-mid)">معتمدة ISO 9001</div>
+          </div>
+          <div class="glass-card" style="padding:18px 24px;text-align:center;flex:1;min-width:130px">
+            <div style="font-size:1.5rem;margin-bottom:6px">🇸🇦</div>
+            <div style="font-size:0.8rem;color:var(--text-gray-mid)">شركة سعودية ١٠٠٪</div>
+          </div>
+        </div>
+        <a href="about.html" class="btn-outline">اقرأ المزيد عنا ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Services Snippet
+     ══════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">خدماتنا</div>
+      <h2 class="section-title">حلول بناء<br><span>متكاملة ومتميزة</span></h2>
+      <div class="chrome-divider"></div>
+      <p class="section-desc">نقدم طيفاً واسعاً من خدمات البناء والتشييد لتلبية كل احتياجاتك</p>
+    </div>
+
+    <div class="services-grid reveal-stagger">
+      <div class="glass-card service-card tilt-card">
+        <div class="tilt-shine"></div>
+        <div class="service-icon">🏗</div>
+        <h3>البناء والتشييد</h3>
+        <p>تصميم وتنفيذ المباني السكنية والتجارية من الصفر بأعلى معايير الجودة والسلامة.</p>
+      </div>
+      <div class="glass-card service-card tilt-card">
+        <div class="tilt-shine"></div>
+        <div class="service-icon">🎨</div>
+        <h3>التصميم الداخلي</h3>
+        <p>تصميم وتنفيذ الديكورات الداخلية الفاخرة التي تعكس شخصيتك وأذواقك الرفيعة.</p>
+      </div>
+      <div class="glass-card service-card tilt-card">
+        <div class="tilt-shine"></div>
+        <div class="service-icon">🏢</div>
+        <h3>المقاولات العامة</h3>
+        <p>تنفيذ مشاريع البناء الشاملة بأعلى المعايير الهندسية والمواصفات الدولية.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:48px" class="reveal">
+      <a href="services.html" class="btn-chrome">🔧 كل خدماتنا ←</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Projects Preview
+     ══════════════════════════════════════ -->
+<section style="background:var(--bg-secondary)">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">مشاريعنا</div>
+      <h2 class="section-title">أبرز<br><span>إنجازاتنا</span></h2>
+      <div class="chrome-divider"></div>
+      <p class="section-desc">نفخر بتنفيذ مئات المشاريع الناجحة في مختلف مناطق المملكة</p>
+    </div>
+
+    <div class="projects-preview-grid" id="projects-preview"></div>
+
+    <div style="text-align:center;margin-top:48px" class="reveal">
+      <a href="projects.html" class="btn-chrome">🏛 مشاهدة كل المشاريع ←</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Testimonials
+     ══════════════════════════════════════ -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">آراء العملاء</div>
+      <h2 class="section-title">ماذا يقول<br><span>عملاؤنا</span></h2>
+      <div class="chrome-divider"></div>
+    </div>
+
+    <div style="overflow:hidden">
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="glass-card testimonial-card">
+          <span class="quote-mark">"</span>
+          <p class="testimonial-text">تجربة رائعة مع شركة الإبداع. نفّذوا مشروع فيلتي في الوقت المحدد وبجودة تفوق التوقعات. فريق محترف ومتعاون في كل خطوة.</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="عميل" loading="lazy" class="testimonial-avatar">
+            <div class="testimonial-info">
+              <div class="testimonial-stars">★★★★★</div>
+              <strong>محمد العتيبي</strong>
+              <span>رجل أعمال، الرياض</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card">
+          <span class="quote-mark">"</span>
+          <p class="testimonial-text">أنجزوا مشروع مكتبنا التجاري باحترافية عالية. الالتزام بالمواعيد والجودة في التشطيب جعلنا نثق بهم لمشاريع أخرى.</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" alt="عميلة" loading="lazy" class="testimonial-avatar">
+            <div class="testimonial-info">
+              <div class="testimonial-stars">★★★★★</div>
+              <strong>سارة الزهراني</strong>
+              <span>مديرة تنفيذية، جدة</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card">
+          <span class="quote-mark">"</span>
+          <p class="testimonial-text">المشروع الصناعي كان ضخماً وتعقيداته كثيرة، لكن فريق الإبداع أثبت كفاءة عالية في الإدارة والتنفيذ. أنصح بهم بشدة.</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="عميل" loading="lazy" class="testimonial-avatar">
+            <div class="testimonial-info">
+              <div class="testimonial-stars">★★★★★</div>
+              <strong>خالد الشمري</strong>
+              <span>مالك مصنع، الدمام</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card">
+          <span class="quote-mark">"</span>
+          <p class="testimonial-text">بنوا منزل أحلامي بالضبط كما تصورته. الاهتمام بالتفاصيل والخامات الفاخرة جعلت المنزل قصراً حقيقياً. شكراً لكم.</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="عميل" loading="lazy" class="testimonial-avatar">
+            <div class="testimonial-info">
+              <div class="testimonial-stars">★★★★★</div>
+              <strong>فيصل الحربي</strong>
+              <span>مهندس، المدينة المنورة</span>
+            </div>
+          </div>
+        </div>
+        <div class="glass-card testimonial-card">
+          <span class="quote-mark">"</span>
+          <p class="testimonial-text">تعاملت معهم في مشروع بنية تحتية ضخم وكانت النتائج مذهلة. سرعة في التنفيذ دون التأثير على الجودة. ممتازون.</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt="عميل" loading="lazy" class="testimonial-avatar">
+            <div class="testimonial-info">
+              <div class="testimonial-stars">★★★★★</div>
+              <strong>عبدالله الغامدي</strong>
+              <span>مسؤول حكومي، الطائف</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-dots">
+      <div class="dot active"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Why Us
+     ══════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">لماذا نحن</div>
+      <h2 class="section-title">ما يجعلنا<br><span>الخيار الأول</span></h2>
+      <div class="chrome-divider"></div>
+    </div>
+
+    <div class="why-grid reveal-stagger">
+      <div class="glass-card why-card">
+        <div class="why-icon">🏆</div>
+        <h3>جودة عالمية</h3>
+        <p>نلتزم بأعلى معايير الجودة العالمية في كل مشروع، مع استخدام أفضل المواد والتقنيات الحديثة.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">⏱</div>
+        <h3>الالتزام بالمواعيد</h3>
+        <p>نحترم وقتك ونلتزم بالجداول الزمنية المتفق عليها. التسليم في الموعد المحدد هو وعدنا لك.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">💎</div>
+        <h3>شفافية تامة</h3>
+        <p>نضمن الشفافية الكاملة في التسعير والتنفيذ. لا مفاجآت مالية، ولا تكاليف خفية.</p>
+      </div>
+      <div class="glass-card why-card">
+        <div class="why-icon">🔧</div>
+        <h3>دعم ما بعد البيع</h3>
+        <p>خدمة الصيانة والدعم الفني متاحة بعد انتهاء المشروع لضمان رضاك الكامل والمستمر.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section style="padding:80px 0;background:var(--bg-secondary)">
+  <div class="container">
+    <div class="glass-card reveal" style="padding:60px 48px;text-align:center;position:relative;overflow:hidden">
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(192,192,192,0.06),transparent 70%);pointer-events:none"></div>
+      <div style="font-size:3rem;margin-bottom:16px">🏗</div>
+      <h2 style="font-size:clamp(1.8rem,4vw,3rem);font-weight:900;color:var(--text-white);margin-bottom:16px">
+        هل أنت مستعد لبناء <span style="background:var(--chrome-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">مشروعك</span>؟
+      </h2>
+      <p style="color:var(--text-gray-mid);font-size:1.05rem;max-width:500px;margin:0 auto 32px">
+        تواصل معنا اليوم واحصل على استشارة مجانية وعرض سعر في خلال ٢٤ ساعة
+      </p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a href="quote.html" class="btn-chrome">🏗 اطلب عرض سعر مجاني</a>
+        <a href="contact.html" class="btn-outline">📞 تواصل معنا</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="footer"></footer>
+
+<!-- Floating Elements -->
+<div class="whatsapp-float">
+  <a href="#" class="whatsapp-btn" target="_blank" rel="noopener">
+    <div class="whatsapp-pulse"></div>
+    💬
+  </a>
+  <div class="whatsapp-tooltip">تواصل معنا الآن</div>
+</div>
+
+<button class="back-to-top" id="back-to-top" aria-label="العودة للأعلى">↑</button>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/loader.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>

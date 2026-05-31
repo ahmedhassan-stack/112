@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشاريعنا — شركة الإبداع للمقاولات</title>
+  <meta name="description" content="معرض مشاريع شركة الإبداع للمقاولات — أكثر من ٤٥٠ مشروع منجز في المملكة">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="custom-cursor"></div>
+<div class="custom-cursor-dot"></div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">إ</div>
+        <div class="nav-logo-text">
+          <span>شركة الإبداع للمقاولات</span>
+          <span>Al-Ibda Construction Co.</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="projects.html" class="active">مشاريعنا</a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="quote.html" class="btn-chrome nav-cta" style="border-radius:50px">اطلب عرض سعر</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mobile-close" id="mobile-close">✕</button>
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">من نحن</a>
+  <a href="services.html">خدماتنا</a>
+  <a href="projects.html">مشاريعنا</a>
+  <a href="contact.html">تواصل معنا</a>
+  <a href="quote.html">اطلب عرض سعر</a>
+</div>
+
+<div class="social-sidebar" id="social-sidebar"></div>
+
+<!-- Inner Hero -->
+<section class="inner-hero">
+  <div class="inner-hero-bg"></div>
+  <div class="inner-hero-content reveal">
+    <div class="breadcrumb">
+      <a href="index.html">الرئيسية</a>
+      <span>←</span>
+      <span style="color:var(--silver-light)">مشاريعنا</span>
+    </div>
+    <h1 class="inner-hero-title">معرض مشاريعنا</h1>
+    <p class="inner-hero-subtitle">أكثر من ٤٥٠ مشروع منجز يحكي قصة نجاحنا</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Projects Gallery
+     ══════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <!-- Filter Bar -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="residential">سكني</button>
+      <button class="filter-btn" data-filter="commercial">تجاري</button>
+      <button class="filter-btn" data-filter="industrial">صناعي</button>
+      <button class="filter-btn" data-filter="infrastructure">بنية تحتية</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="projects-grid" id="projects-grid" style="transition:opacity 0.3s ease,transform 0.3s ease">
+      <!-- Populated by gallery.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     Project Stats
+     ══════════════════════════════════════ -->
+<section style="background:var(--bg-secondary);padding:80px 0">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">إحصاءات المشاريع</div>
+      <h2 class="section-title">أرقام<br><span>تتحدث عنا</span></h2>
+      <div class="chrome-divider"></div>
+    </div>
+
+    <div class="stats-grid reveal-stagger">
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="180" data-suffix="+">٠</span></span>
+        <div class="stat-label">مشروع سكني</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="140" data-suffix="+">٠</span></span>
+        <div class="stat-label">مشروع تجاري</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="80" data-suffix="+">٠</span></span>
+        <div class="stat-label">مشروع صناعي</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number"><span data-count="50" data-suffix="+">٠</span></span>
+        <div class="stat-label">مشروع بنية تحتية</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:80px 0">
+  <div class="container">
+    <div class="glass-card reveal" style="padding:60px 48px;text-align:center">
+      <h2 style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:var(--text-white);margin-bottom:16px">
+        هل أعجبتك مشاريعنا؟
+      </h2>
+      <p style="color:var(--text-gray-mid);max-width:480px;margin:0 auto 32px;font-size:1rem">
+        تواصل معنا اليوم وابدأ رحلة بناء مشروعك الاستثنائي
+      </p>
+      <a href="quote.html" class="btn-chrome">🏗 اطلب عرض سعر الآن</a>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-inner">
+    <img class="lightbox-img" src="" alt="مشروع">
+    <div class="lightbox-details">
+      <div class="section-tag" style="margin-bottom:16px">تفاصيل المشروع</div>
+      <h2 class="lightbox-project-title" style="font-size:1.5rem;font-weight:900;color:var(--text-white);margin-bottom:16px"></h2>
+
+      <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px">
+        <div style="display:flex;align-items:center;gap:12px;font-size:0.9rem;color:var(--text-gray-mid)">
+          <span style="color:var(--silver-mid)">📍</span>
+          <span class="lightbox-project-location"></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:0.9rem;color:var(--text-gray-mid)">
+          <span style="color:var(--silver-mid)">📅</span>
+          <span class="lightbox-project-year"></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;font-size:0.9rem;color:var(--text-gray-mid)">
+          <span style="color:var(--silver-mid)">🏷</span>
+          <span class="lightbox-project-category"></span>
+        </div>
+      </div>
+
+      <p class="lightbox-project-desc" style="color:var(--text-gray-mid);font-size:0.9rem;line-height:1.8;margin-bottom:32px"></p>
+
+      <a href="quote.html" class="btn-chrome" style="align-self:flex-start">اطلب مشروعاً مماثلاً</a>
+    </div>
+  </div>
+
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <button class="lightbox-nav lightbox-prev" onclick="prevProject()">→</button>
+  <button class="lightbox-nav lightbox-next" onclick="nextProject()">←</button>
+</div>
+
+<footer id="footer"></footer>
+
+<div class="whatsapp-float">
+  <a href="#" class="whatsapp-btn" target="_blank" rel="noopener">
+    <div class="whatsapp-pulse"></div>💬
+  </a>
+  <div class="whatsapp-tooltip">تواصل معنا الآن</div>
+</div>
+<button class="back-to-top" id="back-to-top" aria-label="للأعلى">↑</button>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
